@@ -15,9 +15,8 @@ HyperOS2-HyperOS4
  
 ## Things to know
 
-We have referred to some communities and GitHub maintenance projects and have compiled the following content(Only compiler). Operations carry certain risks, so please proceed with caution.
-> ***We are not responsible for any losses caused by this project proposal.***
-我们参考了一些社区和 github 维护项目，整理了以下内容(仅做整理)。操作存在风险，请务必谨慎行事,. 
+We have referred to some communities and GitHub maintenance projects and have compiled the following content(Only compiler). Operations carry certain risks, so please proceed with caution.***We are not responsible for any losses caused by this project proposal.***
+> 我们参考了一些社区和 github 维护项目，整理了以下内容(仅做整理)。操作存在风险，请务必谨慎行事,. 
 ***因实施本项目建议而造成的损失, 概不负责.***
 本项目与小米、中国联通等厂商无隶属或合作关系。
 
