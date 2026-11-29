@@ -151,7 +151,7 @@ We have referred to some communities and GitHub maintenance projects and have co
 
 #### G. 其他
 
-针对`com.miui.guardprovider`如有root建议采用[AntiAntiDefraud]https://github.com/MinaMichita/AntiAntiDefraud的方案(注: 该hook可能过时)
+针对`com.miui.guardprovider`如有root建议采用[AntiAntiDefraud](https://github.com/MinaMichita/AntiAntiDefraud)的方案(注: 该hook可能过时)
 
 
 ---
